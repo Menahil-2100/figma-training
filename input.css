@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+
+@import "./style.css";
+@import "./queries.css";
+
+@tailwind utilities;
+

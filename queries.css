@@ -1,0 +1,840 @@
+/* =============================================
+   Responsive Design — queries.css
+   ============================================= */
+
+/* ── Small Mobile (up to 480px) ─────────────── */
+@media (max-width: 480px) {
+  html {
+    font-size: 50%;
+  }
+
+  .navbar-header {
+    padding: 2rem 2rem !important;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+    z-index: 1000;
+  }
+
+  .main-nav-list {
+    flex-direction: column !important;
+    gap: 1rem !important;
+    font-size: 1.4rem !important;
+  }
+
+  .hero {
+    height: auto !important;
+    min-height: 100svh;
+    background-size: 0, cover !important;
+    background-position: center !important;
+    display: flex;
+    flex-direction: column;
+  }
+  .hero-content {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 2rem 4.8rem !important;
+    flex: 1;
+  }
+  .butterfly,
+  .header-girl {
+    display: none !important;
+  }
+  .hero .heading-h3 {
+    font-size: 3rem !important;
+  }
+  .hero p.heading-h2 {
+    font-size: 2.8rem !important;
+    line-height: 1.3 !important;
+    margin-top: 2.4rem !important;
+  }
+  .hero .subheading {
+    font-size: 1.6rem !important;
+    margin-top: 2.4rem !important;
+  }
+  .hero .btn {
+    font-size: 1.8rem !important;
+    width: 100% !important;
+    margin-top: 3.2rem !important;
+  }
+  /* Fix spacing for the Hasu Yoga logo div */
+  .hero .flex.gap-8.mb-4.mt-\[8\.6rem\] {
+    margin-top: 2.4rem !important;
+  }
+
+  .section-1,
+  .section-2,
+  .section-3,
+  .section-4,
+  .section-5,
+  .section-6,
+  form {
+    padding: 3.2rem 2rem !important;
+  }
+
+  .container {
+    padding: 0 !important;
+    width: 100%;
+  }
+
+  /* headings */
+  .heading-h1 {
+    font-size: 3.2rem;
+  }
+  .heading-h2 {
+    font-size: 2.8rem;
+  }
+  .heading-h3 {
+    font-size: 2rem;
+  }
+  .description {
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+  }
+
+  .benefits-grid,
+  .teachers-grid,
+  .section-2 .container,
+  .section-4 .container {
+    flex-direction: column !important;
+    gap: 2.4rem !important;
+  }
+
+  .image-stack {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .gallery-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.2rem !important;
+  }
+  .gallery-grid > div {
+    width: 100% !important;
+  }
+  .gallery-grid img {
+    aspect-ratio: 4/3 !important;
+    border-radius: 1.6rem !important;
+  }
+  .gallery-grid > div:last-child img {
+    object-position: center !important;
+  }
+
+  .signup-form {
+    width: 100% !important;
+    padding: 3.2rem 2.4rem !important;
+    border-radius: 2.4rem !important;
+  }
+
+  .footer-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 3.2rem !important;
+  }
+  .footer-grid > div {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .footer-grid .flex.gap-4 {
+    flex-direction: column !important;
+    gap: 1.2rem !important;
+  }
+  .footer-grid .flex.gap-4 input,
+  .footer-grid .flex.gap-4 button {
+    width: 100% !important;
+  }
+
+  .section-2 .flex.justify-between {
+    flex-direction: row !important;
+    justify-content: space-around !important;
+    gap: 1.2rem !important;
+    flex-wrap: nowrap !important;
+  }
+  .section-2 .flex.justify-between .no {
+    text-align: center;
+    flex: 1;
+  }
+  .section-2 .heading-h2 {
+    font-size: 1.8rem !important;
+    margin-top: 1rem !important;
+  }
+  .section-2 .subheading {
+    font-size: 1.2rem !important;
+    margin-bottom: 0.8rem !important;
+  }
+
+  .section-4 .flex.gap-16 {
+    flex-direction: column !important;
+    gap: 1.6rem !important;
+  }
+
+  .header {
+    position: relative;
+  }
+
+  /* MOBILE NAV BUTTON */
+  .btn-mobile-nav {
+    display: block !important;
+    z-index: 1000;
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+  }
+
+  .nav-open .icon-mbl[name="menu-outline"] {
+    display: none !important;
+  }
+  .nav-open .icon-mbl[name="close-outline"] {
+    display: block !important;
+  }
+
+  .main-nav {
+    background-color: rgba(255, 255, 255, 0.95);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    transform: translateX(100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease-in;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  .nav-open .main-nav {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  .main-nav-list {
+    flex-direction: column !important;
+    gap: 4.8rem !important;
+    align-items: center;
+    font-size: 3rem !important;
+  }
+
+  /* Copyright Fix */
+  .section-6 hr {
+    margin-top: 6.4rem !important;
+    margin-bottom: 3.2rem !important;
+  }
+  .section-6 .description.opacity-50 {
+    text-align: center !important;
+    padding-bottom: 1.6rem !important;
+    font-size: 1.4rem !important;
+  }
+}
+
+/* ── Mobile (481px – 767px) ─────────────────── */
+@media (min-width: 481px) and (max-width: 767px) {
+  html {
+    font-size: 55%;
+  }
+
+  .navbar-header {
+    padding: 2.4rem 3.2rem !important;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+    z-index: 1000;
+  }
+
+  .main-nav-list {
+    font-size: 1.6rem !important;
+    flex-wrap: wrap !important;
+    gap: 1.2rem !important;
+  }
+
+  /* ── Hero: mobile ── */
+  .hero {
+    height: auto !important;
+    min-height: 100svh;
+    background-size: 0, cover !important;
+    background-position: center !important;
+  }
+  .hero-content {
+    max-width: 90% !important;
+    margin-left: 5% !important;
+    padding: 3.2rem 0;
+  }
+  .butterfly,
+  .header-girl {
+    display: none !important;
+  }
+  .hero .heading-h3 {
+    font-size: 4rem !important;
+  }
+  .hero p.heading-h2 {
+    font-size: 3.6rem !important;
+    line-height: 1.3 !important;
+  }
+  .hero .subheading {
+    font-size: 1.8rem !important;
+  }
+  .hero .btn {
+    font-size: 2rem !important;
+    width: 60% !important;
+  }
+
+  .section-1,
+  .section-2,
+  .section-3,
+  .section-4,
+  .section-5,
+  .section-6,
+  form {
+    padding: 4.8rem 3.2rem !important;
+  }
+
+  .container {
+    padding: 0 !important;
+    width: 100%;
+  }
+
+  .heading-h1 {
+    font-size: 3.6rem;
+  }
+  .heading-h2 {
+    font-size: 3.2rem;
+  }
+  .heading-h3 {
+    font-size: 2.4rem;
+  }
+  .description {
+    font-size: 1.7rem;
+    line-height: 2.8rem;
+  }
+
+  .benefits-grid,
+  .teachers-grid,
+  .section-2 .container,
+  .section-4 .container {
+    flex-direction: column !important;
+    gap: 2.4rem !important;
+  }
+
+  .image-stack {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .gallery-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.2rem !important;
+  }
+  .gallery-grid > div {
+    width: 100% !important;
+  }
+  .gallery-grid img {
+    aspect-ratio: 4/3 !important;
+    border-radius: 1.6rem !important;
+  }
+  .gallery-grid > div:first-child img {
+    object-position: center !important;
+  }
+
+  .gallery-grid > div:nth-child(3) img {
+    object-position: center !important;
+  }
+  .gallery-grid > div:nth-child(6) img {
+    object-position: 50% 20% !important;
+  }
+  .gallery-grid > div:last-child img {
+    object-position: center !important;
+  }
+
+  .signup-form {
+    width: 100% !important;
+    padding: 4rem 3.2rem !important;
+    border-radius: 3.2rem !important;
+  }
+
+  .footer-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 3.2rem !important;
+  }
+  .footer-grid > div {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .footer-grid .flex.gap-4 {
+    flex-direction: column !important;
+    gap: 1.2rem !important;
+  }
+  .footer-grid .flex.gap-4 input,
+  .footer-grid .flex.gap-4 button {
+    width: 100% !important;
+  }
+
+  .section-2 .flex.justify-between {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    gap: 2rem !important;
+  }
+  .section-2 .flex.justify-between .no {
+    flex: 1;
+    text-align: center;
+  }
+
+  .section-4 .flex.gap-16 {
+    flex-wrap: wrap;
+    gap: 2rem !important;
+  }
+  .section-4 .flex.gap-16 .no {
+    flex: 1 1 40%;
+  }
+
+  .header {
+    position: relative;
+  }
+
+  /* MOBILE NAV BUTTON */
+  .btn-mobile-nav {
+    display: block !important;
+    z-index: 1000;
+    position: absolute;
+    top: 3.2rem;
+    right: 3.2rem;
+  }
+
+  .nav-open .icon-mbl[name="menu-outline"] {
+    display: none !important;
+  }
+  .nav-open .icon-mbl[name="close-outline"] {
+    display: block !important;
+  }
+
+  .main-nav {
+    background-color: rgba(255, 255, 255, 0.95);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    transform: translateX(100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease-in;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  .nav-open .main-nav {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  .main-nav-list {
+    flex-direction: column !important;
+    gap: 4.8rem !important;
+    align-items: center;
+    font-size: 3rem !important;
+  }
+
+  .section-6 .description.opacity-50 {
+    text-align: center !important;
+  }
+}
+
+/* ── Tablet (768px – 1024px) ─────────────────── */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .navbar-header {
+    max-width: 60% !important;
+    margin-left: 6% !important;
+    padding: 3rem 0 !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .main-nav {
+    display: block !important;
+    position: static !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    pointer-events: auto !important;
+    background: none !important;
+    width: 100% !important;
+  }
+
+  .main-nav-list {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    font-size: 1.8rem !important;
+    gap: 0 !important;
+  }
+  html {
+    font-size: 58%;
+  }
+
+  .hero {
+    height: 100vh;
+    background-size:
+      80% 100%,
+      cover !important;
+    background-position:
+      left 10% center,
+      center !important;
+  }
+  .hero-content {
+    max-width: 60% !important;
+    margin-left: 6% !important;
+    z-index: 10;
+  }
+  /* Force hide burger on tablet/desktop */
+  .btn-mobile-nav {
+    display: none !important;
+  }
+  .butterfly {
+    display: block !important;
+    max-width: 6rem !important;
+  }
+  .header-girl {
+    display: none !important;
+  }
+  .hero .heading-h3 {
+    font-size: 4.8rem !important;
+  }
+  .hero p.heading-h2 {
+    font-size: 4.8rem !important;
+    line-height: 1.3 !important;
+  }
+  .hero .subheading {
+    font-size: 2.2rem !important;
+  }
+  .hero .btn {
+    font-size: 2.2rem !important;
+    width: 50% !important;
+  }
+
+  .section-1,
+  .section-2,
+  .section-3,
+  .section-4,
+  .section-5,
+  .section-6,
+  form {
+    padding: 6.4rem 4.8rem !important;
+  }
+
+  .container {
+    padding: 0 !important;
+    width: 100%;
+  }
+
+  .heading-h1 {
+    font-size: 4rem;
+  }
+  .heading-h2 {
+    font-size: 3.6rem;
+  }
+  .heading-h3 {
+    font-size: 2.8rem;
+  }
+  .description {
+    font-size: 1.8rem;
+  }
+
+  .section-2 .container,
+  .section-4 .container {
+    flex-direction: column !important;
+    gap: 4rem !important;
+  }
+
+  .image-stack {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .benefits-grid,
+  .teachers-grid {
+    flex-wrap: wrap !important;
+  }
+  .benefits-grid .benefit,
+  .teachers-grid .teacher {
+    flex: 1 1 calc(50% - 2.4rem) !important;
+    min-width: 0;
+  }
+
+  .gallery-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 1.4rem !important;
+  }
+  .gallery-grid > div {
+    width: 100% !important;
+  }
+  .gallery-grid > div:nth-child(2) {
+    grid-column: 2 / span 2 !important;
+  }
+  .gallery-grid > div:nth-child(8) {
+    grid-row: 2;
+    grid-column: 1 / span 1 !important;
+  }
+  .gallery-grid img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    border-radius: 1.8rem !important;
+  }
+
+  .signup-form {
+    width: 80% !important;
+    padding: 4.8rem !important;
+    border-radius: 4rem !important;
+  }
+
+  .footer-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 2.4rem !important;
+  }
+  .footer-grid > div {
+    padding-left: 1.6rem !important;
+    padding-right: 1.6rem !important;
+  }
+
+  .footer-grid .flex.gap-4 {
+    flex-direction: column !important;
+    gap: 1.2rem !important;
+  }
+  .footer-grid .flex.gap-4 input,
+  .footer-grid .flex.gap-4 button {
+    width: 100% !important;
+  }
+}
+
+/* ── Small Desktop (1025px – 1280px) ─────────── */
+@media (min-width: 1025px) and (max-width: 1280px) {
+  .navbar-header {
+    max-width: 54% !important;
+    margin-left: 12% !important;
+    padding: 3.4rem 0 !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .main-nav {
+    display: block !important;
+    position: static !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    pointer-events: auto !important;
+    background: none !important;
+    width: 100% !important;
+  }
+
+  .main-nav-list {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    font-size: 2rem !important;
+    gap: 0 !important;
+  }
+  html {
+    font-size: 60%;
+  }
+
+  .btn-mobile-nav {
+    display: none !important;
+  }
+
+  .hero {
+    height: 100vh;
+    background-size:
+      72% 100%,
+      cover !important;
+    background-position:
+      left 14% center,
+      center !important;
+  }
+  .hero-content {
+    max-width: 54% !important;
+    margin-left: 12% !important;
+  }
+  .butterfly {
+    display: block !important;
+    max-width: 12rem !important;
+  }
+  .header-girl {
+    display: block !important;
+    max-width: 30rem !important;
+  }
+  .hero .heading-h3 {
+    font-size: 5.2rem !important;
+  }
+  .hero p.heading-h2 {
+    font-size: 4.8rem !important;
+    line-height: 1.2 !important;
+  }
+  .hero .subheading {
+    font-size: 2.2rem !important;
+  }
+  .hero .btn {
+    font-size: 2rem !important;
+    width: 40% !important;
+  }
+
+  .section-1,
+  .section-2,
+  .section-3,
+  .section-4,
+  .section-5,
+  .section-6,
+  form {
+    padding: 8rem 6.4rem !important;
+  }
+
+  .container {
+    padding: 0 !important;
+    max-width: 110rem;
+  }
+
+  .image-stack {
+    max-width: 56rem !important;
+    height: 36rem !important;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(6, 1fr) !important;
+  }
+
+  /* footer stays 5-col */
+  .footer-grid {
+    grid-template-columns: repeat(5, 1fr) !important;
+  }
+
+  .signup-form {
+    width: 60% !important;
+    padding: 5.6rem !important;
+  }
+}
+
+/* ── Large Desktop (1281px+) ─────────────────── */
+@media (min-width: 1280px) {
+  .navbar-header {
+    max-width: 50% !important;
+    margin-left: 14% !important;
+    padding: 4.8rem 0 !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .main-nav {
+    display: block !important;
+    position: static !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    pointer-events: auto !important;
+    background: none !important;
+    width: 100% !important;
+  }
+
+  .main-nav-list {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    font-size: 2rem !important;
+    gap: 0 !important;
+  }
+
+  .hero {
+    height: 100vh;
+    background-size:
+      70% 100%,
+      cover !important;
+    background-position:
+      left 15% center,
+      center !important;
+  }
+  .hero-content {
+    max-width: 50% !important;
+    margin-left: 14% !important;
+  }
+  .butterfly {
+    display: block !important;
+    max-width: 14rem !important;
+  }
+  .header-girl {
+    display: block !important;
+    max-width: 40rem !important;
+  }
+
+  .hero .heading-h3 {
+    font-size: 6rem !important;
+  }
+  .hero p.heading-h2 {
+    font-size: 5.4rem !important;
+    line-height: 1.2 !important;
+  }
+  .hero .subheading {
+    font-size: 2.4rem !important;
+  }
+  .hero .btn {
+    font-size: 2.2rem !important;
+    width: 35% !important;
+  }
+
+  .btn-mobile-nav {
+    display: none !important;
+  }
+
+  .section-1,
+  .section-2,
+  .section-3,
+  .section-4,
+  .section-5,
+  .section-6,
+  form {
+    padding: 9.6rem !important;
+  }
+
+  .container {
+    padding: 0 !important;
+    max-width: 120rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(6, 1fr) !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(5, 1fr) !important;
+  }
+
+  .signup-form {
+    width: 50% !important;
+    padding: 8.6rem !important;
+  }
+}
